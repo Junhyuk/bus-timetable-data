@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "cityCode": 32020,
-  "generatedAt": "2026-12-10T10:08:25Z",
+  "generatedAt": "2026-12-10T10:56:38Z",
   "routeTypes": {
     "path": "sha256/e9521775596727b412cdf958ba48e0893fa4660091d8149e7bb0de6362c2aedb/route-types.sqlite",
     "sha256": "e9521775596727b412cdf958ba48e0893fa4660091d8149e7bb0de6362c2aedb",
