@@ -1,0 +1,15 @@
+{
+  "changed_at": 1797810405,
+  "city_code": 33010,
+  "content_sha256": "06465e78b9cdfa514afbab23aafaae33334cd1290452aac1a5906127edec1ae5",
+  "history": "history/v20261220-234645.json",
+  "occurrence_count": 9227,
+  "path": "sha256/e7f88c988be4be1fc8baefca4d8456f91781be78fb204852f70e4aa900e034c0/cheongju.sqlite",
+  "route_count": 120,
+  "schema_version": 1,
+  "sha256": "e7f88c988be4be1fc8baefca4d8456f91781be78fb204852f70e4aa900e034c0",
+  "size_bytes": 1417216,
+  "status": "initial",
+  "stop_count": 2756,
+  "verified_at": 1797810405
+}
