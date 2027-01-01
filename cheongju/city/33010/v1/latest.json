@@ -1,15 +1,15 @@
 {
-  "changed_at": 1798204763,
+  "changed_at": 1798814568,
   "city_code": 33010,
-  "content_sha256": "f3be144d2116efb434f6c20a395ff13dbd571de1fef2e160c08c76f0b99c3dbc",
-  "history": "history/v20261225-131923.json",
-  "occurrence_count": 9183,
-  "path": "sha256/6702f0a985d6c4568b8d68ab848c25e7069769a0afd19bc154aaf9495988efa3/cheongju.sqlite",
+  "content_sha256": "de2c5b142b25d157ea41350af32602088e074bad83915d1900f8a2ee52a51f9e",
+  "history": "history/v20270101-144248.json",
+  "occurrence_count": 9188,
+  "path": "sha256/ba938904fc05c3dcf8ef2235691cf2ac8a8fe08733cebf3e80fca92a1f47ff08/cheongju.sqlite",
   "route_count": 119,
   "schema_version": 1,
-  "sha256": "6702f0a985d6c4568b8d68ab848c25e7069769a0afd19bc154aaf9495988efa3",
+  "sha256": "ba938904fc05c3dcf8ef2235691cf2ac8a8fe08733cebf3e80fca92a1f47ff08",
   "size_bytes": 1421312,
-  "status": "unchanged",
-  "stop_count": 2742,
-  "verified_at": 1798555509
+  "status": "changed",
+  "stop_count": 2745,
+  "verified_at": 1798814568
 }
