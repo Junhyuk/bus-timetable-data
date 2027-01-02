@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": "20270101T102516-kst-99b9ed79ba4f",
-  "path": "snapshots/20270101T102516-kst-99b9ed79ba4f.db",
-  "size_bytes": 4468736,
-  "sha256": "99b9ed79ba4fedb65675b779ab8f645da67650ad61a8688d585c8ba01994baa9"
+  "version": "20270102T101349-kst-0d3beea7b7e9",
+  "path": "snapshots/20270102T101349-kst-0d3beea7b7e9.db",
+  "size_bytes": 4546560,
+  "sha256": "0d3beea7b7e95e26a895ffaca843c74746e8c6b180feec5b96d3e0596a49dde1"
 }
